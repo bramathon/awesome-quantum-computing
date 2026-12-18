@@ -48,6 +48,7 @@ Compilers transform logical quantum circuits
 * [BQSKit](https://github.com/BQSKit/bqskit) - Berkeley Quantum Synthesis Toolkit is a full-stack quantum compiler that uses numerical and approximate methods to find high-performing compilations.
 * [Cirq.transformers](https://github.com/quantumlib/Cirq/tree/main/cirq-core/cirq/transformers) - Cirq's built-in transformers offer a variety of compilation passes, but does not include routing.
 * [PyZX](https://github.com/zxcalc/pyzx) - Python library for quantum circuit rewriting and optimisation using the ZX-calculus 
+* [QForge](https://github.com/nazeeh111/QForge) - Compile fixed-point nonlinear functions to reversible quantum circuits with checkable error bounds and resource reports.
 
 # Error Mitigation
 
